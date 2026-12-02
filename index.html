@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="منصة توعوية تشرح هلوسة الذكاء الاصطناعي ومشكلاتها وكيفية التحقق من المعلومات.">
+  <title>الهلوسة ومشكلات الذكاء الاصطناعي</title>
+  <style>
+    :root{--red:#e63946;--dark:#10131b;--panel:#191f2b;--light:#f5f7fb;--muted:#b9c0cc}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Tahoma,Arial,sans-serif;background:var(--dark);color:var(--light);line-height:1.8}
+    a{color:inherit;text-decoration:none}
+    header{position:sticky;top:0;z-index:10;background:#10131beF;border-bottom:1px solid #303746;backdrop-filter:blur(10px)}
+    nav{max-width:1100px;margin:auto;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+    .brand{font-size:20px;font-weight:bold}.brand span{color:var(--red)}
+    nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap;font-size:14px}
+    nav a:hover{color:#ff6873}
+    .hero{min-height:82vh;display:grid;place-items:center;text-align:center;padding:70px 6%;background:radial-gradient(circle at 50% 15%,#45212c 0,#171b27 38%,#10131b 75%)}
+    .hero-inner{max-width:850px;animation:appear 1s ease}
+    .tag{display:inline-block;border:1px solid #713642;color:#ff9aa2;border-radius:30px;padding:5px 15px;margin-bottom:18px}
+    h1{font-size:clamp(32px,6vw,58px);line-height:1.35;margin-bottom:18px}
+    h1 span{color:#ff5966}
+    .hero p{color:var(--muted);font-size:18px;max-width:700px;margin:0 auto 28px}
+    .btn{display:inline-block;background:var(--red);padding:11px 24px;border-radius:10px;font-weight:bold;transition:.25s}
+    .btn:hover{transform:translateY(-3px);background:#ff5360}
+    section{max-width:1100px;margin:auto;padding:70px 6%}
+    .section-title{text-align:center;font-size:30px;margin-bottom:12px}
+    .section-lead{text-align:center;color:var(--muted);margin:0 auto 35px;max-width:720px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+    .card{background:var(--panel);border:1px solid #303746;border-radius:16px;overflow:hidden;transition:.3s}
+    .card:hover{transform:translateY(-7px);border-color:#a84452}
+    .card img{width:100%;height:175px;object-fit:cover;display:block}
+    .card-content{padding:20px}.card h3{color:#ff7781;margin-bottom:8px}.card p{color:var(--muted);font-size:15px}
+    .notice{background:#241b25;border-right:4px solid var(--red);padding:20px;border-radius:12px;margin-top:25px}
+    .steps{counter-reset:item;display:grid;gap:14px;max-width:800px;margin:auto}
+    .step{background:var(--panel);padding:17px 20px;border-radius:12px;border:1px solid #303746}
+    .step strong{color:#ff7781}
+    .video-box{max-width:780px;margin:25px auto 0;background:#080a10;border:1px solid #3b4352;border-radius:16px;padding:12px}
+    video{width:100%;max-height:420px;border-radius:10px;background:#080a10}
+    .video-note{text-align:center;color:var(--muted);font-size:13px;margin-top:8px}
+    footer{text-align:center;padding:28px 15px;background:#0b0e14;color:var(--muted);border-top:1px solid #303746}
+    footer b{color:#ff7781}
+    .reveal{opacity:0;transform:translateY(25px);transition:opacity .7s,transform .7s}
+    .reveal.show{opacity:1;transform:none}
+    @keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    @media(max-width:600px){nav{justify-content:center}nav ul{justify-content:center;gap:12px}.hero{min-height:75vh}.hero p{font-size:16px}section{padding:55px 5%}}
+  </style>
+</head>
+<body>
+<header>
+  <nav>
+    <a class="brand" href="#home">وعي <span>AI</span></a>
+    <ul>
+      <li><a href="#about">ما هي الهلوسة؟</a></li>
+      <li><a href="#causes">الأسباب</a></li>
+      <li><a href="#risks">المخاطر</a></li>
+      <li><a href="#solutions">الحلول</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <span class="tag">افهم الذكاء الاصطناعي بوعي</span>
+      <h1>هلوسة <span>الذكاء الاصطناعي</span></h1>
+      <p>هل يمكن للذكاء الاصطناعي أن يقدم معلومة تبدو صحيحة لكنها غير حقيقية؟ تعرّف على الهلوسة، وأسبابها، ومخاطرها، وكيف تتحقق من الإجابات.</p>
+      <a class="btn" href="#about">اكتشف more</a>
+    </div>
+  </section>
+
+  <section id="about" class="reveal">
+    <h2 class="section-title">ما المقصود بهلوسة الذكاء الاصطناعي؟</h2>
+    <p class="section-lead">هي حالة ينتج فيها نظام الذكاء الاصطناعي إجابة غير صحيحة أو معلومات مختلقة، وقد يعرضها بأسلوب واثق يجعلها تبدو حقيقية.</p>
+    <div class="grid">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" alt="تصور رقمي للذكاء الاصطناعي">
+        <div class="card-content"><h3>إجابة تبدو مقنعة</h3><p>قد تكون الإجابة مرتبة وواضحة، لكن ذلك لا يعني بالضرورة أنها صحيحة.</p></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80" alt="شبكة رقمية">
+        <div class="card-content"><h3>معلومات غير دقيقة</h3><p>قد يخلط النظام بين الحقائق أو يذكر أسماء ومراجع أو أرقامًا غير موجودة.</p></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="شخص يستخدم الحاسوب">
+        <div class="card-content"><h3>ضرورة التحقق</h3><p>تعامل مع الإجابات باعتبارها نقطة بداية للبحث، لا بديلًا عن المصادر الموثوقة.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="causes" class="reveal">
+    <h2 class="section-title">لماذا تحدث الهلوسة؟</h2>
+    <p class="section-lead">هناك عدة عوامل قد تجعل النظام ينتج معلومات غير دقيقة.</p>
+    <div class="grid">
+      <article class="card"><div class="card-content"><h3>نقص المعلومات</h3><p>قد لا تتوفر للنظام بيانات كافية أو حديثة للإجابة بدقة.</p></div></article>
+      <article class="card"><div class="card-content"><h3>السؤال غير الواضح</h3><p>السؤال الغامض قد يؤدي إلى فهم غير صحيح للمطلوب.</p></div></article>
+      <article class="card"><div class="card-content"><h3>توقع الكلمات</h3><p>تولّد النماذج النص بناءً على الأنماط، وليس عن طريق التأكد من كل حقيقة تلقائيًا.</p></div></article>
+    </div>
+  </section>
+
+  <section id="risks" class="reveal">
+    <h2 class="section-title">ما مخاطر الهلوسة؟</h2>
+    <p class="section-lead">قد تسبب المعلومات الخاطئة ارتباكًا أو قرارات غير مناسبة، خصوصًا عند استخدامها دون مراجعة.</p>
+    <div class="notice"><strong>تذكّر:</strong> لا تعتمد على إجابة الذكاء الاصطناعي وحدها في الأمور المهمة. ارجع دائمًا إلى مصادر موثوقة ومتخصصة.</div>
+  </section>
+
+  <section id="solutions" class="reveal">
+    <h2 class="section-title">كيف تتجنب الوقوع في فخ المعلومات الخاطئة؟</h2>
+    <p class="section-lead">اتبع هذه الخطوات البسيطة عند استخدام أدوات الذكاء الاصطناعي.</p>
+    <div class="steps">
+      <div class="step"><strong>1. اطلب المصادر:</strong> اطلب روابط أو أسماء مراجع يمكن التحقق منها.</div>
+      <div class="step"><strong>2. قارن المعلومات:</strong> راجع المعلومة في أكثر من مصدر موثوق.</div>
+      <div class="step"><strong>3. تحقق من التواريخ والأرقام:</strong> انتبه للمعلومات الحديثة والإحصاءات.</div>
+      <div class="step"><strong>4. لا تفترض أن الثقة تعني الصحة:</strong> الأسلوب الواثق لا يضمن صحة الإجابة.</div>
+    </div>
+  </section>
+
+  <section class="reveal" id="video">
+    <h2 class="section-title">شاهد المقدمة</h2>
+    <p class="section-lead">يمكنك إضافة فيديو تعريفي قصير عن المشروع هنا.</p>
+    <div class="video-box">
+      <video controls muted playsinline poster="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80">
+        <source src="ai-intro.mp4" type="video/mp4">
+        متصفحك لا يدعم تشغيل الفيديو.
+      </video>
+      <p class="video-note">اسم ملف الفيديو المطلوب: ai-intro.mp4 — اجعله في نفس مجلد index.html، ويفضل أن تكون مدته 6 إلى 7 ثوانٍ.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>إعداد وتصميم: <b>عبد الله سيد</b></p>
+  <p>منصة توعوية عن الهلوسة ومشكلات الذكاء الاصطناعي © 2026</p>
+</footer>
+<script>
+  const items = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  items.forEach(item => observer.observe(item));
+</script>
+</body>
+</html>
